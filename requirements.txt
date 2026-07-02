@@ -8,6 +8,6 @@ anthropic
 pydantic
 python-dateutil
 httpx
-python-telegram-bot>=22.7
-apscheduler>=3.11.2
+python-telegram-bot>=22.8
+apscheduler>=3.11.3
 tzdata
